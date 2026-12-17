@@ -70,6 +70,22 @@ button { appearance: none; margin: 0; padding: 0; border: 0; background: none; c
 .bio { margin-top: 2.25rem; }
 .group + .group { margin-top: 1.5rem; }
 
+/* ---------- Hidden footer credit ---------- */
+
+.inspiration { display: flex; justify-content: flex-end; margin-top: 2rem; }
+.inspiration-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.625rem;
+  min-height: 2.75rem;
+  padding-inline: 0.625rem;
+  font-size: 0.75rem;
+}
+.inspiration-label { opacity: 0; transition: opacity 160ms var(--soft); }
+.inspiration-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--faint); }
+.inspiration-link:is(:hover, :focus-visible) .inspiration-label { opacity: 1; }
+
 /* ---------- Entrance: rows fade up one after another, once per session ---------- */
 
 /* The fill is backwards, not both: a finished animation stops styling the row,
@@ -238,7 +254,7 @@ li .drop-inner > p + p { padding-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   [data-in], .rule { animation: none !important; }
-  .drop, .drop-inner > p, .plus, .copy .swap { transition-duration: 0s !important; transition-delay: 0s !important; }
+  .drop, .drop-inner > p, .plus, .copy .swap, .inspiration-label { transition-duration: 0s !important; transition-delay: 0s !important; }
   /* the status still changes, as a plain crossfade in place */
   .status-item, .status-item[data-leaving] { transform: none; filter: none; }
 }
