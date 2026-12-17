@@ -112,7 +112,7 @@ export const projects = {
 
 export const elsewhere = [
   { name: 'Email', note: 'evangribar@icloud.com', href: 'mailto:evangribar@icloud.com', copy: 'evangribar@icloud.com' },
-  { name: 'Book a chat', href: 'https://cal.com/evangribar' },
+  { name: 'Book a chat', note: 'cal.com/evangribar', href: 'https://cal.com/evangribar' },
   { name: 'LinkedIn', note: 'in/evangribar', href: 'https://www.linkedin.com/in/evangribar/' },
   { name: 'GitHub', note: '@EvanGribar', href: 'https://github.com/EvanGribar' },
   { name: 'X', note: '@evangribar', href: 'https://x.com/evangribar' },
