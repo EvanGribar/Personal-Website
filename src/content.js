@@ -118,6 +118,8 @@ export const elsewhere = [
   { name: 'X', note: '@evangribar', href: 'https://x.com/evangribar' },
 ]
 
+export const inspiration = { label: 'Inspired by benji.org', href: 'https://benji.org/' }
+
 // The not-found page (app/not-found.jsx).
 export const notFound = {
   title: 'Not found',

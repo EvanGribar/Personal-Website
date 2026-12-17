@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react'
 import { Separator } from '@ui-sdk/react/separator'
-import { profile, work, education, projects, elsewhere } from '../content.js'
+import { profile, work, education, projects, elsewhere, inspiration } from '../content.js'
 import { ENTRANCE_MS, SEEN_KEY, endEntrance } from '../lib/entrance.js'
 import Bio from './Bio.jsx'
 import Status from './Status.jsx'
@@ -59,6 +59,11 @@ export default function Home({ conditions = null, repos = {} }) {
           {elsewhere.map((item) => <LinkRow key={item.name} item={item} />)}
         </Group>
       </main>
+      <footer className="inspiration">
+        <a className="inspiration-link" href={inspiration.href} target="_blank" rel="noreferrer">
+          <span className="inspiration-label">{inspiration.label}</span>
+        </a>
+      </footer>
     </div>
   )
 }

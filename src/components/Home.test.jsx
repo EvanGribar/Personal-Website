@@ -10,6 +10,13 @@ test('renders the name and every section', () => {
   }
 })
 
+test('the footer credit links to the original inspiration', () => {
+  render(<Home />)
+  const credit = screen.getByRole('link', { name: 'Inspired by benji.org' })
+  expect(credit).toHaveAttribute('href', 'https://benji.org/')
+  expect(credit.closest('footer')).toBe(screen.getByRole('contentinfo'))
+})
+
 test('work rows expand to show details', () => {
   render(<Home />)
   const row = screen.getByRole('button', { name: /Mystical Dream Travel/ })
