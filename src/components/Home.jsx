@@ -62,7 +62,6 @@ export default function Home({ conditions = null, repos = {} }) {
       <footer className="inspiration">
         <a className="inspiration-link" href={inspiration.href} target="_blank" rel="noreferrer">
           <span className="inspiration-label">{inspiration.label}</span>
-          <span className="inspiration-dot" aria-hidden="true" />
         </a>
       </footer>
     </div>
