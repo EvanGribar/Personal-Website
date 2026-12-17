@@ -80,7 +80,7 @@ export function llmsTxt() {
     '',
     '## Contact',
     '',
-    ...elsewhere.map((item) => `- [${item.name}](${item.href})${item.note ? `: ${item.note}` : ''}`),
+    ...elsewhere.map((item) => `- [${item.name}](${item.href}): ${item.note}`),
     '',
   ].join('\n')
 }
