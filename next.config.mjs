@@ -2,7 +2,7 @@
 // check them again on every visit. They rarely change, and the page links
 // them with a content hash, so browsers may keep them for a day and refresh
 // them in the background for a week after that.
-const assets = ['/icon.svg', '/apple-icon.png', '/opengraph-image.png', '/favicon.ico']
+const assets = ['/icon.svg', '/apple-icon.png', '/opengraph-image.png', '/callsign/opengraph-image.png', '/favicon.ico']
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {

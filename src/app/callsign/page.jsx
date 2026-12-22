@@ -2,11 +2,16 @@ import Callsign from '../../components/Callsign.jsx'
 import { profile } from '../../content.js'
 import { callsign } from '../../callsign.js'
 
+const title = `${callsign.title} | ${profile.name}`
+
+// The preview image is opengraph-image.png in this folder, which X cards use
+// too. twitter is set here so the card doesn't keep the home page's words.
 export const metadata = {
-  title: `${callsign.title} | ${profile.name}`,
+  title,
   description: callsign.description,
   alternates: { canonical: callsign.path },
-  openGraph: { title: `${callsign.title} | ${profile.name}`, description: callsign.description, type: 'article', url: callsign.path },
+  openGraph: { title, description: callsign.description, type: 'article', url: callsign.path },
+  twitter: { card: 'summary_large_image', title, description: callsign.description },
 }
 
 export default function Page() {
