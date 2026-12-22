@@ -245,7 +245,7 @@ li .drop-inner > p + p { padding-top: 0; }
   .group h2 { padding: 0 0 0.5rem; }
   .hit { display: block; padding-block: 0.25rem; }
   .line > .hit { white-space: normal; }
-  .name { display: block; padding-right: 8rem; }
+  .name { display: block; padding-right: 9.75rem; } /* clears the longest date, set over the top right */
   .comma { display: none; }
   .note { display: block; }
   .when { position: absolute; top: 0; right: 0; padding-top: 0.25rem; }
