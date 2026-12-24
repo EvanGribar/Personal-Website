@@ -21,7 +21,10 @@ export default function Callsign() {
             <span>{author.name}</span>
           </Link>
           <h1>{callsign.title}</h1>
-          <time className="date" dateTime={date.iso}>{date.text}</time>
+          <time className="date" dateTime={date.iso}>
+            <span className="date-long">{date.text}</span>
+            <span className="date-short">{date.short}</span>
+          </time>
         </header>
 
         <article>
@@ -38,7 +41,7 @@ export default function Callsign() {
               {section.code && (
                 <figure className="term-block" data-reveal>
                   <div className="term-bar">{section.code.label}</div>
-                  <pre><code>{section.code.lines.join('\n')}</code></pre>
+                  <pre><code>{section.code.lines.map((line) => <span key={line} className="cmd-line">{`${line}\n`}</span>)}</code></pre>
                 </figure>
               )}
               {section.after?.map((text, i) => <p key={i} data-reveal>{text}</p>)}

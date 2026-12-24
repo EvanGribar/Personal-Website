@@ -46,7 +46,7 @@ export const work = [
   {
     name: 'The University of Alabama',
     note: 'MIS 200 TA',
-    when: 'Aug 2026 – Dec 2026',
+    when: 'Aug – Dec 2026',
     detail: [
       'Supported about 120 undergraduate business students in an introductory management information systems course.',
       'Evaluated Excel-based business analytics assignments and case studies, and helped with course administration, grading, and quality assurance.',

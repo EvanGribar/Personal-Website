@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import Reveal from './Reveal.jsx'
 
 // Small faux product screens for the Callsign page, in the spirit of
@@ -56,6 +57,11 @@ function CodeDemo({ d, caption, mark }) {
   )
 }
 
+// Lets a long file path wrap after a slash, so the file name stays whole.
+function Path({ text }) {
+  return text.split('/').map((part, i) => <Fragment key={i}>{i > 0 && <>/<wbr /></>}{part}</Fragment>)
+}
+
 // A ticket carrying the code, copied across to the one command that finds
 // its place.
 function LookupDemo({ d, caption }) {
@@ -70,7 +76,7 @@ function LookupDemo({ d, caption }) {
         <div className="card term">
           <p className="cmd"><span>$</span> <span className="typed" data-step="" style={{ '--d': 2700, '--n': d.command.length }}>{d.command}</span></p>
           {d.rows.map(([k, v], i) => (
-            <p key={k} className={`out${i === 0 ? ' hot' : ''}`} {...at(3900 + i * 170)}><span>{k}</span><b>{v}</b></p>
+            <p key={k} className={`out${i === 0 ? ' hot' : ''}`} {...at(3900 + i * 170)}><span>{k}</span><b><Path text={v} /></b></p>
           ))}
         </div>
       </div>

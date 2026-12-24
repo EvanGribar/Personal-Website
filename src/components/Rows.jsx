@@ -28,10 +28,12 @@ export function Drop({ paragraphs }) {
   )
 }
 
-function Label({ name, note, trailing = null }) {
+// On phones the date sits over the top right of the row. The name wraps around
+// an unseen float exactly as wide as that row's own date (see .clear-when).
+function Label({ name, note, when, trailing = null }) {
   return (
     <>
-      <span className="name">{name}</span>
+      <span className="name">{when && <span className="clear-when" data-when={when} aria-hidden="true" />}{name}</span>
       {note && <><span className="comma">, </span><span className="note">{note}{trailing}</span></>}
     </>
   )
@@ -54,7 +56,7 @@ export function ExpandRow({ item }) {
     <Collapsible render={<li />}>
       <div className="line">
         <CollapsibleTrigger className="hit">
-          <Label name={item.name} note={item.note} trailing={<Plus />} />
+          <Label name={item.name} note={item.note} when={item.when} trailing={<Plus />} />
         </CollapsibleTrigger>
         {item.when && <span className="when">{item.when}</span>}
       </div>
@@ -70,7 +72,7 @@ export function LinkRow({ item }) {
     <li>
       <div className="line">
         <a className="hit" href={item.href} {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}>
-          <Label name={item.name} note={item.note} />
+          <Label name={item.name} note={item.note} when={item.when} />
         </a>
         {item.when && <span className="when">{item.when}</span>}
         {item.copy && <CopyButton value={item.copy} />}
