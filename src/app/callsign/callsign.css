@@ -49,7 +49,10 @@
 
 .term-block { margin: 1.5rem 0 0; border-radius: 12px; background: color-mix(in srgb, var(--ink) 4%, var(--bg)); overflow: hidden; }
 .term-bar { padding: 0.5rem 1rem; border-bottom: 1px solid var(--rule); color: var(--dim); font-size: 0.75rem; line-height: 1rem; }
-.term-block pre { margin: 0; padding: 0.875rem 1rem; overflow-x: auto; font: 0.75rem/1.25rem ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0; }
+.term-block pre { margin: 0; padding: 0.875rem 1rem; white-space: pre-wrap; overflow-wrap: anywhere; font: 0.75rem/1.25rem ui-monospace, 'SF Mono', Menlo, Consolas, monospace; letter-spacing: 0; }
+/* a command too long for the line continues indented, so two never read as three */
+.term-block .cmd-line { display: block; padding-left: 2ch; text-indent: -2ch; }
+.date-short { display: none; }
 
 .essay article > .closing { margin-top: 1.75rem; }
 
@@ -200,6 +203,13 @@
 .essay article h2::after { transform-origin: left; transition: transform 0.9s var(--open, cubic-bezier(0.22, 1, 0.36, 1)) 0.1s; }
 .essay article h2[data-pending]::after { transform: scaleX(0); }
 
+@media (max-width: 359px) {
+  .date-long { display: none; }
+  .date-short { display: inline; }
+  /* the typed command can't wrap, so it shrinks to stay inside its card */
+  .demo .cmd { font-size: 0.6875rem; }
+  .demo .card.term { padding-inline: 0.75rem; }
+}
 @media (max-width: 560px) {
   .essay-head { grid-template-columns: auto minmax(0, 1fr) auto; }
   .essay-head h1 { text-align: center; }

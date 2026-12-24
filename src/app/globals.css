@@ -184,6 +184,7 @@ html:not(.seen) .rule { animation: draw-rule 0.9s var(--open) 0.12s backwards; }
 .hit:focus-visible { outline: none; }
 .hit:focus-visible::after { outline: 2px solid var(--focus); outline-offset: -2px; }
 .name { color: var(--ink); }
+.clear-when { display: none; }
 .comma, .note { color: var(--dim); transition: color 0.2s ease; }
 .when { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.1875rem var(--pad) 0; color: var(--dim); font-variant-numeric: tabular-nums; white-space: nowrap; transition: color 0.2s ease; }
 
@@ -245,7 +246,10 @@ li .drop-inner > p + p { padding-top: 0; }
   .group h2 { padding: 0 0 0.5rem; }
   .hit { display: block; padding-block: 0.25rem; }
   .line > .hit { white-space: normal; }
-  .name { display: block; padding-right: 9.75rem; } /* clears the longest date, set over the top right */
+  .name { display: block; }
+  /* keeps the name clear of its date, which is set over the top right */
+  .clear-when { display: block; float: right; visibility: hidden; margin-left: 0.75rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .clear-when::before { content: attr(data-when); }
   .comma { display: none; }
   .note { display: block; }
   .when { position: absolute; top: 0; right: 0; padding-top: 0.25rem; }
