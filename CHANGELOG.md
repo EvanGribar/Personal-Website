@@ -1,5 +1,20 @@
 # Changelog
 
+## [2.4.0](https://github.com/EvanGribar/Personal-Website/compare/v2.3.0...v2.4.0) (2026-12-24)
+
+
+### Features
+
+* add a Cal.com booking link ([#67](https://github.com/EvanGribar/Personal-Website/issues/67)) ([26d5480](https://github.com/EvanGribar/Personal-Website/commit/26d5480e97a7241b89a50c9b0f3772acbf02bfad))
+* add a hidden design inspiration credit ([#68](https://github.com/EvanGribar/Personal-Website/issues/68)) ([a6677df](https://github.com/EvanGribar/Personal-Website/commit/a6677dfe22d19021ae11eb657e559c88f4018be1))
+* add a plain-language Callsign page ([#65](https://github.com/EvanGribar/Personal-Website/issues/65)) ([f846a53](https://github.com/EvanGribar/Personal-Website/commit/f846a53d1e86b8034c4097ceca146befade5d652))
+
+
+### Bug Fixes
+
+* stop the phone date overlap and add a /callsign link preview ([#69](https://github.com/EvanGribar/Personal-Website/issues/69)) ([f3b986f](https://github.com/EvanGribar/Personal-Website/commit/f3b986f119124efc1e0ffe5b94c66d72bfa32b42))
+* tidy the home rows and /callsign page on narrow phones ([#71](https://github.com/EvanGribar/Personal-Website/issues/71)) ([859d5a0](https://github.com/EvanGribar/Personal-Website/commit/859d5a04717a0e0a7ef141542e7d7b9120ef89a8))
+
 ## [2.3.0](https://github.com/EvanGribar/Personal-Website/compare/v2.2.0...v2.3.0) (2026-12-09)
 
 
